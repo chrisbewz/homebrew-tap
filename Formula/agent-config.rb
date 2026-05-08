@@ -3,8 +3,8 @@ class AgentConfig < Formula
 
   desc "CLI tool for deploying and managing AI coding agent configurations"
   homepage "https://github.com/chrisbewz/agent-config"
-  url "https://github.com/chrisbewz/agent-config/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "a09ebefbd69cb3e9c91d3a3a6abffb76baa9a1c5dd33f4ca4a20c2ebe7eec4de"
+  url "https://github.com/chrisbewz/agent-config/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "3454aa27a42249db227ca9348255f677d209873b1cf48a64b1e250254f902f7c"
   license "MIT"
   head "https://github.com/chrisbewz/agent-config.git", branch: "main"
 
